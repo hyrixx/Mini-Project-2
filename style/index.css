@@ -1,0 +1,179 @@
+main {
+    width: min(1200px, 100% - 2 * var(--page-padding));
+    margin: auto;
+}
+
+#hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    padding: 0 0 40px;
+}
+
+#hero h1 {
+    color: var(--text);
+    font-family: var(--Bebas);
+    font-weight: 400;
+    font-size: clamp(64px, 8vw, 112px);
+    line-height: 0.88;
+    letter-spacing: 1px;
+    margin: 0 0 30px;
+}
+
+#hero p {
+    font-size: 22px;
+    color: var(--subtext);
+    max-width: 480px;
+    margin: 0 0 40px
+}
+
+#hero img {
+    width: 100%;
+    object-fit: cover;
+    aspect-ratio: 0.9;
+    border-radius: 35px;
+}
+
+#egypt {
+    color: var(--orange);
+}
+
+#menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding-top: 40px;
+    border-top: 1px solid var(--line);
+}
+
+#menu h1 {
+    flex: 0 0 100%;
+    margin: 0 0 16px;
+    font-family: var(--Bebas);
+    font-weight: 400;
+    font-size: clamp(35px, 5vw, 64px);
+    line-height: 1;
+}
+
+.card {
+    flex: 1 1 240px;
+    min-width: 0;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    overflow: hidden;
+    transition: transform .15s;
+    position: relative;
+}
+
+.card h2 {
+    flex: 1;
+    font-family: var(--Bebas);
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 1.1;
+    letter-spacing: 0.5px;
+    margin: 0;
+    padding: 25px 25px 0;
+}
+
+.card .price {
+    position: absolute;
+    right: 14px;
+    bottom: 14px;
+    padding: 6px 14px;
+    background: var(--orange);
+    color: #1a1a1a;
+    font-weight: 700;
+    font-size: 16px;
+    border-radius: 1000px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .35);
+}
+
+.card:hover {
+    transform: translateY(-2px)
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+}
+
+.card-more {
+    justify-content: center;
+    align-items: flex-start;
+    background: transparent;
+    border: 2px dashed var(--orange);
+    padding: 25px;
+}
+
+.card-more:hover {
+    transform: none;
+}
+
+.card-more h2 {
+    flex: none;
+    color: var(--orange);
+    font-size: 40px;
+    padding: 0;
+}
+
+@media (max-width: 900px) {
+    #hero {
+        gap: 30px;
+    }
+ 
+    #hero p {
+        font-size: 19px;
+    }
+}
+ 
+@media (max-width: 700px) {
+    #hero {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+ 
+    #hero h1 {
+        margin-bottom: 20px;
+    }
+ 
+    #hero p {
+        font-size: 18px;
+        margin: 0 auto 28px;
+    }
+ 
+    #hero img {
+        aspect-ratio: 4 / 3;
+        border-radius: 25px;
+    }
+ 
+    #menu {
+        gap: 18px;
+        padding-top: 28px;
+    }
+ 
+    .card {
+        flex-basis: 100%;
+    }
+ 
+    .card h2 {
+        font-size: 26px;
+    }
+ 
+    .card-more {
+        align-items: center;
+        text-align: center;
+    }
+ 
+    .card-more h2 {
+        font-size: 34px;
+    }
+}
+ 

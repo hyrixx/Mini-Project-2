@@ -1,0 +1,15 @@
+.input-background {
+    background-color: rgb(47, 28, 28);
+    border: 1px solid rgb(37, 10, 10);
+    color: var(--subtext);
+}
+
+.input-background:focus {
+    background-color: rgb(87, 45, 45);
+    border: 1px solid rgb(70, 29, 29);
+}
+
+.input-background:checked {
+    background-color: rgb(70, 2, 2);
+    border: 1px solid rgb(70, 29, 29);   
+}

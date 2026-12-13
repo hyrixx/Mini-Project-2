@@ -1,0 +1,8 @@
+.table-transparent {
+  --bs-table-bg: transparent;
+  --bs-table-accent-bg: transparent;
+}
+
+.table {
+  --bs-table-color: var(--text);
+}
