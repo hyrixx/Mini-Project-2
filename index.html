@@ -6,9 +6,11 @@
     <meta name="author" content="Fouad">
     <meta name="description" content="The worst noodles you'll ever eat">
     <title>Fouad Restaurant</title>
+    <link rel="icon" href="media/logo.png" type="image/png">
     <link rel="stylesheet" href="style/common.css">
     <link rel="stylesheet" href="style/index.css">
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 <body>
     <header>
@@ -20,6 +22,7 @@
             <a href="about.html">About</a>
             <a href="menu.html">Menu</a>
             <a href="reserve.html">Reservation</a>
+            <a href="#cart-panel" class="fa fa-shopping-cart icon-btn" id="cart"><span></span></a>
         </nav>
     </header>
     <main>
@@ -38,17 +41,17 @@
             <article class="card">
                 <h2>Sweet and Sour Chicken with Noodles</h2>
                 <img src="/media/menu/Sweet-Sour-Chicken-Ramen-Noodles.jpg" alt="Sweet and Sour Chicken with Noodles">
-                <button class="price">160 EGP</button>
+                <a class="price">160 EGP</a>
             </article>
             <article class="card">
                 <h2>Korean Beef Ramen with Kimchi</h2>
                 <img src="/media/menu/Kimchi-Beef-Stew.jpg" alt="Korean Beef Ramen with Kimchi">
-                <button class="price">140 EGP</button>
+                <a class="price">140 EGP</a>
             </article>
             <article class="card">
                 <h2>Chicken Udon Noodles</h2>
                 <img src="/media/menu/Hoisin-Chicken-Udon-Noodles.jpg" alt="Chicken Udon Noodles">
-                <button class="price">135 EGP</button>
+                <a class="price">135 EGP</a>
             </article>
             <article class="card card-more">
                 <h2>and More..!</h2>
@@ -57,6 +60,36 @@
         </section>
     </main>
 
+    <div id="cart-overlay" class="cart-overlay"></div>
+    <aside id="cart-panel" class="cart-panel">
+        <div class="cart-head">
+            <h2>Your cart</h2>
+            <button id="cart-close" class="icon-btn" type="button" aria-label="Close cart">&#10005;</button>
+        </div>
+        <ul id="cart-list" class="cart-list"></ul>
+        <div class="cart-empty" id="cart-empty">
+            <p>Your cart is empty. Add a dish from the menu.</p>
+            <a href="menu.html">Go to Menu</a>
+        </div>
+        <div class="cart-footer">
+            <p class="cart-total">Total: <strong><span id="cart-total">0</span> EGP</strong></p>
+            <button id="cart-clear" class="cart-clear" type="button">Clear cart</button>
+        </div>
+    </aside>
+
+    <template id="cart-row-template">
+        <li class="item-row">
+            <span class="item-name"></span>
+            <span class="item-price"></span>
+            <div class="item-controls">
+                <button class="qty-btn" type="button" data-action="minus">-</button>
+                <span class="item-qty"></span>
+                <button class="qty-btn" type="button" data-action="plus">+</button>
+                <button class="item-remove" type="button" data-action="remove">Remove</button>
+            </div>
+        </li>
+    </template>
+
     <footer>
         <a class="footer-logo" href="#">
             <img src="media/logo.png" alt="Fouad Restaurant">
@@ -64,5 +97,7 @@
         </a>
         <span>&copy; 2026-2027 —  1<sup>st</sup> Mini-Project by Fouad!</span>
     </footer>
+
+    <script src="script.js" defer></script>
 </body>
 </html>

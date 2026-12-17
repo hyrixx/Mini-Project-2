@@ -1,15 +1,102 @@
-.input-background {
-    background-color: rgb(47, 28, 28);
-    border: 1px solid rgb(37, 10, 10);
-    color: var(--subtext);
+.input {
+    background-color: var(--surface);
+    border: 0;
+    border-radius: 10px;
+    color: var(--text);
 }
 
-.input-background:focus {
-    background-color: rgb(87, 45, 45);
+.height-fix {
+    height: 40px;
+}
+
+.input:focus {
+    outline: none;
+    box-shadow: none;
+    color: var(--text);
+    background-color: var(--surface);
+    border: 1px solid rgb(172 87 87);
+}
+
+.input:checked {
+    background-color: var(--checked);
     border: 1px solid rgb(70, 29, 29);
 }
 
-.input-background:checked {
-    background-color: rgb(70, 2, 2);
-    border: 1px solid rgb(70, 29, 29);   
+.error-msg {
+    display: block;
+    margin-top: 5px;
+    color: var(--light-red);
+    font-size: 14px;
+}
+
+.form-status {
+    margin-top: 10px;
+    font-weight: 700;
+    white-space: pre-line;
+}
+
+.form-status.error {
+    color: var(--light-red);
+}
+
+.form-status.success {
+    color: var(--light-green);
+}
+
+.bookings {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+}
+
+.booking-empty {
+    color: var(--subtext);
+}
+
+.booking-list {
+    display: grid;
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.booking-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 16px 20px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background-color: var(--surface);
+}
+
+.booking-title {
+    margin: 0 0 4px;
+    font-family: var(--Bebas);
+    font-size: 25px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.booking-detail {
+    margin: 0;
+    color: var(--subtext);
+    overflow-wrap: anywhere;
+}
+
+.cancel-btn {
+    flex-shrink: 0;
+    padding: 8px 18px;
+    border: 1px solid var(--line);
+    border-radius: 1000px;
+    background: transparent;
+    color: var(--text);
+    cursor: pointer;
+}
+
+.cancel-btn:hover {
+    border-color: var(--red);
+    color: var(--red);
 }

@@ -21,9 +21,50 @@
     object-fit: cover;
 }
 
-.price {
+.price-btn {
+    font-family: var(--Inter);
+    font-weight: 700;
+    cursor: pointer;
+    border: 0;
+    border-radius: 1000px;
+    padding: 20px 35px;
+    transition: transform 0.15s;
     background: var(--orange);
     color: #1a1a1a;
     font-size: 16px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, .35);
+}
+
+.price-btn:hover {
+    transform: translateY(-2px);
+}
+
+.price-btn.added {
+    background: #2e7d4f;
+}
+
+.search-input {
+    background-color: var(--surface);
+    border: 0;
+    border-radius: 10px;
+    height: 40px;
+    color: var(--text);
+}
+
+.search-input::placeholder {
+    color: var(--subtext);
+}
+
+.search-input:focus {
+    outline: none;
+    box-shadow: none;
+    color: var(--text);
+    background-color: var(--surface);
+    border: 1px solid rgb(172 87 87);
+}
+
+#search-details {
+    color: var(--subtext);
+    text-align: left;
+    margin-top: 5px;
 }
